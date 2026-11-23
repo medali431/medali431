@@ -27,7 +27,7 @@
 
 
    
-<h2>👨‍💻 Software Development & AI Projects:</h2>
+<h2>🤖 AI Assistants & LLM Systems:</h2>
 
 - <b>AI Assistants & Conversational Agents</b>
   - [AI Portfolio Assistant](https://github.com/medali431/portfolio-agent) · [🔗 Live demo](https://portfolio-agent-delta-lac.vercel.app)
@@ -50,6 +50,25 @@
 
 - <b>C# (.NET Desktop Applications)</b>
   - [Hotel-Managment-System](https://github.com/medali431/Hotel-Managment-System)
+
+<h2>📱 Mobile, IoT & Real-time :</h2>
+
+- <b>IoT, Embedded Systems & Machine Learning</b>
+  - [BumpGuard](https://github.com/medali431/BumpGuard)
+    - 🏆 *1st Prize, ENISO IoT Challenge 2026*
+    - *Stack: ESP32, MPU6050, Bluetooth Low Energy (BLE), Flutter, Machine Learning.*
+    - *Description: Real-time road anomaly detection system using an ESP32 and MPU6050 accelerometer to capture and analyze vibration time series. An ML model classifies road events (potholes, speed bumps) and transmits detection results via BLE to a Flutter mobile application, helping drivers identify road hazards.*
+
+- <b>Mobile Applications & Embedded AI</b>
+  - [AgriScan](https://github.com/medali431/agriscan-app)
+    - *Stack: TypeScript, Mobile Development, Embedded AI, Image Classification.*
+    - *Description: AI-powered plant disease detection application that enables users to capture or import plant images and obtain real-time diagnoses through an embedded image classification model.*
+
+- <b>Real-Time Communication & VoIP</b>
+  - [EchoParrot – Internship at ONRTECH](https://github.com/ONRTECH/echoparrot_desktop_mobile)
+    - *Stack: WebRTC, Twilio VoIP, React Native.*
+    - *Description: Cross-platform real-time video conferencing application for desktop and mobile, integrating video calls, VoIP communication and chat. The React Native mobile application reuses the same backend APIs as the desktop version.*
+
 
 <h2>📚 Certifications</h2>
 
