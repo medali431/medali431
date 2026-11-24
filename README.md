@@ -33,6 +33,12 @@
   - [AI Portfolio Assistant](https://github.com/medali431/portfolio-agent) · [🔗 Live demo](https://portfolio-agent-delta-lac.vercel.app)
     - *Stack: JavaScript (Node.js), Vercel Serverless Functions, Groq (Llama 3.3), HTML/CSS.*
     - *Description: Conversational AI agent deployed in production that answers recruiters' questions about my profile, projects and availability. Built with a hardened system prompt (hallucination and prompt-injection guardrails), a server-side API key and a responsive chat interface.*
+   
+- <b>AI Agents & Workflow Automation</b>
+  - [LangChain Browser Email Agent](https://github.com/medali431/langchain_browser_email_agent)
+    - *Stack: Python, LangChain, LangGraph, Groq, Tavily, Crawl4AI, Gmail SMTP.*
+    - *Description: Conversational AI agent that researches companies, summarizes web information and emails reports on request.*
+
 - <b>Banking & Machine Learning</b>
   - [Banking Customer Segmentation & Product Recommendation](https://github.com/medali431/bank-recommendation)
     - *Stack: Python, pandas, scikit-learn, FastAPI, Streamlit, Jupyter.*
