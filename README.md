@@ -60,7 +60,7 @@
 <h2>📱 Mobile, IoT & Real-time :</h2>
 
 - <b>IoT, Embedded Systems & Machine Learning</b>
-  - [BumpGuard](https://github.com/medali431/BumpGuard)
+  - [BumpGuard](https://github.com/medali431/BumpGuard-.git)
     - 🏆 *1st Prize, ENISO IoT Challenge 2026*
     - *Stack: ESP32, MPU6050, Bluetooth Low Energy (BLE), Flutter, Machine Learning.*
     - *Description: Real-time road anomaly detection system using an ESP32 and MPU6050 accelerometer to capture and analyze vibration time series. An ML model classifies road events (potholes, speed bumps) and transmits detection results via BLE to a Flutter mobile application, helping drivers identify road hazards.*
